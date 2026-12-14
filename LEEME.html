@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Doraimonuwu — cómo subir tu página</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 2rem 1.25rem 4rem; background: #0b0910; color: #f2eaff; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; }
+  p.lead { color: #b9a8d6; margin: 0 0 2rem; }
+  section { border: 1px solid #2a2140; border-radius: 16px; padding: 1.1rem 1.25rem; margin: 0 0 1rem; background: #141020; }
+  h2 { font-size: 1.05rem; margin: 0 0 .6rem; display: flex; gap: .5rem; align-items: baseline; }
+  h2 span { color: #b98cff; font-size: .8rem; font-weight: 600; }
+  ol { margin: 0; padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  a { color: #c9a7ff; }
+  code { background: #241b36; padding: .1rem .35rem; border-radius: 6px; font-size: .9em; }
+  .note { color: #b9a8d6; font-size: .9rem; margin-top: .6rem; }
+  .page-link { display: inline-block; margin: 0 0 1.5rem; padding: .6rem 1rem; border-radius: 999px; background: #b98cff; color: #180a2b; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Doraimonuwu</h1>
+  <p class="lead">Tu página está lista en esta carpeta. Elige un hosting gratuito, sin pagar dominio.</p>
+  <a class="page-link" href="./index.html">Ver mi página</a>
+
+  <section>
+    <h2>Cloudflare Pages <span>gratis · recomendado</span></h2>
+    <ol>
+      <li>Entra en <a href="https://dash.cloudflare.com/" target="_blank" rel="noopener">dash.cloudflare.com</a> y crea una cuenta gratuita.</li>
+      <li>En <strong>Workers &amp; Pages</strong> pulsa <strong>Create</strong> → <strong>Pages</strong> → <strong>Upload assets</strong>.</li>
+      <li>Ponle un nombre y arrastra <strong>toda esta carpeta</strong>.</li>
+      <li>Pulsa <strong>Deploy site</strong>. Tu dirección será <code>nombre.pages.dev</code>.</li>
+    </ol>
+    <p class="note">Para actualizar: vuelve a exportar, entra al proyecto y sube la carpeta de nuevo.</p>
+  </section>
+
+  <section>
+    <h2>Netlify Drop <span>gratis · sin cuenta al principio</span></h2>
+    <ol>
+      <li>Abre <a href="https://app.netlify.com/drop" target="_blank" rel="noopener">app.netlify.com/drop</a>.</li>
+      <li>Arrastra esta carpeta a la página.</li>
+      <li>Te dará una dirección <code>algo.netlify.app</code> al instante.</li>
+      <li>Crea una cuenta gratuita si quieres conservarla y poder actualizarla.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>GitHub Pages <span>gratis · para quien ya usa GitHub</span></h2>
+    <ol>
+      <li>Crea un repositorio público nuevo en <a href="https://github.com/new" target="_blank" rel="noopener">github.com/new</a>.</li>
+      <li>En el repositorio pulsa <strong>Add file</strong> → <strong>Upload files</strong> y sube el contenido de esta carpeta (incluida la carpeta <code>es</code> y <code>_astro</code>).</li>
+      <li>Ve a <strong>Settings</strong> → <strong>Pages</strong> y elige <strong>Deploy from a branch</strong> → <code>main</code> → <code>/ (root)</code>.</li>
+      <li>En unos minutos estará en <code>tuusuario.github.io/nombre-del-repo</code>.</li>
+    </ol>
+    <p class="note">Las rutas de esta exportación son relativas, así que funciona dentro de una subcarpeta.</p>
+  </section>
+
+  <section>
+    <h2>Dominio propio <span>opcional</span></h2>
+    <ol>
+      <li>Compra un dominio (unos 10–12 USD al año) en cualquier registrador.</li>
+      <li>En Cloudflare Pages abre tu proyecto → <strong>Custom domains</strong> → añade el dominio y sigue el DNS que te indique.</li>
+      <li>También puedes usar un subdominio, por ejemplo <code>links.tudominio.com</code>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Consejos</h2>
+    <ul>
+      <li>No cambies los nombres de las carpetas: las rutas son relativas.</li>
+      <li>Si usas un solo idioma, exporta solo ese idioma para que no queden enlaces vacíos.</li>
+      <li>Vuelve a exportar y reemplaza los archivos cada vez que edites tu perfil.</li>
+    </ul>
+  </section>
+</main>
+</body>
+</html>
